@@ -21,7 +21,7 @@ microframework. We currently use the following packages in our application:
 - requests 2.3.0
 - urllib3 1.9
 
-We are also making use of MySQL Community Edition (v 5.1) to house our database.
+We are also making use of MySQL Community Edition (v 5.1) to house our database and Elasticsearch (v1.4) to provide the backend search functionality.
 
 ### Features
 
