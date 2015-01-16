@@ -1,20 +1,8 @@
 # Government Publications Portal
 
-In 2003, Mayor Michael Bloomberg signed legislation that has brought about a new era in the City Hall Library’s long history of making government information available to the public. “Local Law 11,” as it is called, amended the City Charter to require that all city agencies transmit to the Department of Records, in electronic format, “each report, document, study and publication required by local law, executive order, or mayoral directive to be published, issued, or transmitted to the council or mayor.” Council Member Gale Brewer, chair of the Technology in Government Committee, worked closely with Department staff to spearhead the legislation. Since its passage in 2003, more than 6,000 New York City agency-produced reports and other publications are now quickly and easily accessible via “Mandarin,” the City Hall Library’s automated catalog.
-
-The Municipal Library operated by the New York City Department of Records and
-Information Services (DORIS) is responsible for providing information about City
-government to the public. This includes reports dating to the 19th Century and 
-up-to-the minute reports that are available on our website.
-
-We have revamped the government publications portal to provide easy access to 
-these documents and we have increased the number of reports available online. 
-This new portal includes reports from most City offices and agencies. We will 
-be adding additional types of information to the portal in the upcoming months 
-and we will continue to solicit past reports and additional government 
-participants. You will not find documents from the following entities on this 
-portal: The Center for Innovation through Data Intelligence, The Economic 
-Development Corporation, and The Health and Hospitals Corporation.
+The New York City Municipal Library provides information about City government to the public This includes hard-copy materials dating to the 19th Century and up-to-the minute reports that are available on our website. 
+ 
+We have revamped the government publications portal to provide easy access to reports issued by City agencies and we have increased the number of reports available online. This new portal includes reports from most City offices and agencies. You will not find documents from the following entities on this portal: the Center for Innovation through Data Intelligence, the Economic Development Corporation, and The Health and Hospitals Corporation. We will be adding additional types of information to the portal in the upcoming months and we will continue to solicit past reports and additional government participants.  
 
 ### Technical Background
 
@@ -66,11 +54,10 @@ and display them in unique ways to users.
 ### Getting Involved
 
 We are launching this product as a beta so that we can get your input. Please
-use our feedback form or Github issues to submit new requests and bug reports.
+use our feedback form or Github Issues to submit new requests and bug reports.
 We would also encourage you to send any improvements on our code. Clone our 
 repository and show us what you can do with our codebase to make it even better.
 
 ### Acknowledgements
 
-Special thanks to our four talented interns
-(Alan Chen, Alvi Kabir, Brandon Tang, and Panagis Alisandratos);
+Special thanks to our four talented interns:  Alan Chen, Alvi Kabir, Brandon Tang, and Panagis Alisandratos; to Jeff Merritt from the Mayor’s Office and to Steve Bezman at DOITT. 
