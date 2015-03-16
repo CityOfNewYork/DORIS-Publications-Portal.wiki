@@ -2,14 +2,15 @@
 
 The New York City Municipal Library provides information about City government to the public This includes hard-copy materials dating to the 19th Century and up-to-the minute reports that are available on our website. 
  
-We have revamped the government publications portal to provide easy access to reports issued by City agencies and we have increased the number of reports available online. This new portal includes reports from most City offices and agencies. You will not find documents from the following entities on this portal: the Center for Innovation through Data Intelligence, the Economic Development Corporation, and The Health and Hospitals Corporation. We will be adding additional types of information to the portal in the upcoming months and we will continue to solicit past reports and additional government participants.  
+We have revamped the government publications portal to provide easy access to reports issued by City agencies and we have increased the number of reports available online. This new portal includes reports from most City offices and agencies. You will not find documents from the following entities on this portal: The Equal Employment Practices Commission and the Center for Economic Opportunity. We will be adding additional types of information to the portal in the upcoming months and we will continue to solicit past reports and additional government participants.  
 
 ### Technical Background
 
 This application was built under the direction of Joel Castillo by three 
 talented interns from the NYU Polytechnic School of Engineering, Alan Chen, 
-Alvi Kabir, and Panagis (Peter) Alisandratos using Python and the Flask 
-microframework. We currently use the following packages in our application:
+Alvi Kabir, and Panagis (Peter) Alisandratos using Python and the Django framework.
+
+We currently use the following packages in our application:
 
 - Django 1.6.6
 - django-endless-pagination 2.0
@@ -30,10 +31,6 @@ document titles, descriptions, agencies, types, and categories to give you the
 best possible results.
 - Advanced Search – You can filter your results By Agency, Category, and Type 
 to make the search even faster and targeted.
-- Fulltext Search – The next version of the app will have full text search for 
-all documents.
-Currently this feature is only available for the City Record published from 
-2008 to the present.
 - Sorting – All searches can be sorted by Agency, Category, Type, and Relevance.
 - Dynamic Pagination – Allows users to view 10, 20, 50, or 100 results per page.
 - Embedded PDFs – To make it easier to view the documents, the files are 
@@ -41,7 +38,6 @@ embedded in the results page, allowing the user to view their document without
 manually saving to their computer.
 
 ### Upcoming Features
-
 - Full Text Search – Full text search will be available for all documents in 
 the near future, making it even easier to find the right document.
 - Relevancy Scores – A percentage based score of how relevant a result is to 
@@ -60,4 +56,4 @@ repository and show us what you can do with our codebase to make it even better.
 
 ### Acknowledgements
 
-Special thanks to our four talented interns:  Alan Chen, Alvi Kabir, Brandon Tang, and Panagis Alisandratos; to Jeff Merritt from the Mayor’s Office and to Steve Bezman at DOITT. 
+Special thanks to our four talented interns:  Alan Chen, Alvi Kabir, Brandon Tang, and Panagis Alisandratos; to Jeff Merritt from the Mayor’s Office and to Steve Bezman, Prince Gupta, and Anand Krishnan at DOITT. 
